@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Box Model</title>
+
+    <style>
+
+        .box {
+            width: 120px;
+            height: 80px;
+            border: 3px solid black;
+            padding: 15px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .box1 {
+            background-color: lightpink;
+            border-color: red;
+        }
+
+        .box2 {
+            background-color: lightblue;
+            border-color: blue;
+        }
+
+        .box3 {
+            background-color: lightgreen;
+            border-color: green;
+        }
+
+
+        .box {
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .block {
+            display: block;
+            background-color: lightblue;
+            margin: 5px;
+        }
+
+        .inline {
+            display: inline;
+            background-color: lightgreen;
+        }
+
+        .inlineblock {
+            display: inline-block;
+            background-color: lightpink;
+            width: 120px;
+            height: 50px;
+            margin: 5px;
+            padding: 10px;
+        }
+
+        .box1 {
+            border-radius: 10px;
+        }
+
+        .box2 {
+            border-radius: 20px;
+        }
+
+        .box3 {
+            border-radius: 30px;
+        }
+        .content {
+            width: 200px;
+            height: 100px;
+            padding: 20px;
+            border: 5px solid purple;
+            margin: 10px;
+        }
+
+        .content1 {
+            box-sizing: content-box;
+            background-color: lightyellow;
+        }
+
+        .content2 {
+            box-sizing: border-box;
+            background-color: lightcyan;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Model and Layout</h1>
+
+    <h2>Exercise 1: Three Boxes</h2>
+
+    <div class="box box1">Box 1</div>
+    <div class="box box2">Box 2</div>
+    <div class="box box3">Box 3</div>
+
+    <h2>Exercise 2: Padding and Margin</h2>
+
+    <p>Padding creates space inside an element.</p>
+    <p>Margin creates space outside an element.</p>
+
+    <h2>Exercise 3: Display Properties</h2>
+
+    <h3>Block</h3>
+    <div class="block">Block 1</div>
+    <div class="block">Block 2</div>
+
+    <h3>Inline</h3>
+    <span class="inline">Inline 1</span>
+    <span class="inline">Inline 2</span>
+
+    <h3>Inline-Block</h3>
+    <div class="inlineblock">Box 1</div>
+    <div class="inlineblock">Box 2</div>
+    <div class="inlineblock">Box 3</div>
+
+    <h2>Exercise 4: Border Radius</h2>
+
+    <div class="box box1">Rounded 1</div>
+    <div class="box box2">Rounded 2</div>
+    <div class="box box3">Rounded 3</div>
+
+    <h2>Exercise 5: Box Sizing</h2>
+
+    <div class="content content1">
+        Content Box
+    </div>
+
+    <div class="content content2">
+        Border Box
+    </div>
+
+</body>
+</html>
