@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blog Layout using Float</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: gray;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .content {
+            float: left;
+            width: 65%;
+            background-color: lightblue;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        .sidebar {
+            float: right;
+            width: 30%;
+            background-color: lightyellow;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        .clearfix::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Blog Website</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Blog</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container clearfix">
+
+        <div class="content">
+            <h2>Welcome to My Blog</h2>
+            <p>
+                This is the main content area.
+                Here we can write blog articles
+                and share information.
+            </p>
+
+            <h2>Latest Article</h2>
+            <p>
+                HTML and CSS are used to create
+                beautiful and responsive websites.
+            </p>
+        </div>
+
+        <div class="sidebar">
+            <h2>Sidebar</h2>
+            <p>Recent Posts</p>
+            <p>Categories</p>
+            <p>Popular Articles</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Copyright 2026 My Blog</p>
+    </footer>
+
+</body>
+</html>
