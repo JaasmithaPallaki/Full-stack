@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Positioning and Float</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .static {
+            position: static;
+            background-color: lightblue;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .relative {
+            position: relative;
+            top: 10px;
+            left: 30px;
+            background-color: lightgreen;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        img {
+            width: 150px;
+            height: 120px;
+            float: left;
+            margin: 10px;
+        }
+
+        .paragraph {
+            padding: 10px;
+            overflow: auto;
+        }
+
+        .container {
+            position: relative;
+            height: 200px;
+            background-color: lightyellow;
+            margin: 20px;
+        }
+
+        .sidebar {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 150px;
+            height: 200px;
+            background-color: orange;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .content {
+            margin-left: 150px;
+            padding: 10px;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            box-sizing: border-box;
+            background-color: darkblue;
+            color: white;
+            padding: 15px;
+            z-index: 10;
+        }
+
+        .main {
+            margin-top: 60px;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Fixed Navigation Header
+    </header>
+
+    <div class="main">
+
+        <h1>CSS Positioning and Float</h1>
+
+        <h2>Exercise 1: Static and Relative Position</h2>
+
+        <div class="static">
+            Static Position
+        </div>
+
+        <div class="relative">
+            Relative Position
+        </div>
+
+        <h2>Exercise 2: Float Image</h2>
+
+        <div class="paragraph">
+
+            <img src="https://image01-in.oneplus.net/media/202607/28/33c2ea43f6be217cc40077d4f52eb2ae.png?x-amz-process=image/format,webp/quality,Q_80" width="100" height="80">
+
+            <p>
+                This paragraph appears beside the image
+                because the image uses float: left.
+                The text flows around the image.
+                Float is used to position images
+                on the left or right side of text.
+            </p>
+
+        </div>
+
+        <h2>Exercise 3: Two Column Layout</h2>
+
+        <div class="container">
+
+            <div class="sidebar">
+                <h3>Sidebar</h3>
+                Menu 1<br>
+                Menu 2<br>
+                Menu 3
+            </div>
+
+            <div class="content">
+                <h3>Main Content</h3>
+
+                This is the main content area.
+                The sidebar uses absolute positioning
+                inside a relative parent container.
+            </div>
+
+        </div>
+
+        <h2>Exercise 4: Fixed Header</h2>
+
+        <p>
+            Fixed positioning keeps the header
+            visible at the top of the screen.
+        </p>
+
+        <p>
+            When we scroll the webpage,
+            the header remains in the same position.
+        </p>
+
+        <p>
+            CSS positioning controls the placement
+            of HTML elements.
+        </p>
+
+        <p>
+            Static is the default positioning method.
+        </p>
+
+        <p>
+            Relative positioning moves an element
+            from its original position.
+        </p>
+
+        <p>
+            Absolute positioning places an element
+            relative to its positioned parent.
+        </p>
+
+        <p>
+            Fixed positioning keeps an element
+            attached to the browser window.
+        </p>
+
+        <p>
+            This is additional content to demonstrate
+            scrolling while the header remains fixed.
+        </p>
+
+        <p>
+            End of the webpage.
+        </p>
+
+    </div>
+
+</body>
+</html>
