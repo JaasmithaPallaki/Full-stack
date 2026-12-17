@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors</title>
+
+    <style>
+    
+        p {
+            color: blue;
+            font-size: 18px;
+        }
+        #mydiv {
+            background-color: lightyellow;
+            border: 2px solid green;
+            padding: 15px;
+        }
+        .item1 {
+            color: red;
+        }
+
+        .item2 {
+            color: purple;
+        }
+
+        a[href*="http"] {
+            color: green;
+            font-weight: bold;
+        }
+
+        
+        a:hover {
+            color: red;
+            background-color: yellow;
+        }
+
+        p::first-letter {
+            color: orange;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        li:nth-child(even) {
+            background-color: lightblue;
+        }
+
+        h2::before {
+            content: "★ ";
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Selectors Demonstration</h1>
+
+    <h2>Paragraphs</h2>
+    <p>This is the first paragraph.</p>
+    <p>This is the second paragraph.</p>
+
+    <h2>Lists</h2>
+    <ul>
+        <li class="item1">HTML</li>
+        <li class="item2">CSS</li>
+        <li class="item1">JavaScript</li>
+        <li class="item2">Python</li>
+        <li class="item1">Java</li>
+    </ul>
+
+    <h2>ID Selector</h2>
+    <div id="mydiv">
+        This div is styled using an ID selector.
+    </div>
+
+    <h2>Attribute Selector and Hover</h2>
+    <a href="https://www.google.com">Visit Google</a>
+   
+
+</body>
+</html>
